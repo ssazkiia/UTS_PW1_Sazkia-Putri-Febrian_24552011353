@@ -11,11 +11,11 @@ Cara menjalankan: buka `frontend/index.html` di browser (atau pakai Live Server)
 ### Screenshot
 | Halaman | Screenshot |
 |---|---|
-| Halaman Utama | ![home](screenshots/home.png) |
-| Detail Informasi | ![detail](screenshots/detail.png) |
-| Login | ![login](screenshots/login.png) |
-| Registrasi | ![register](screenshots/register.png) |
-| Menu Utama | ![menu](screenshots/menu.png) |
+| Halaman Utama | ![home](screenshots/png/home.png) |
+| Detail Informasi | ![detail](screenshots/png/detail.png) |
+| Login | ![login](screenshots/png/login.png) |
+| Registrasi | ![register](screenshots/png/register.png) |
+| Menu Utama | ![menu](screenshots/png/menu.png) |
 
 ## Project 2 - CRUD API (`/backend`)
 Node.js + Express, data dummy di memori.
