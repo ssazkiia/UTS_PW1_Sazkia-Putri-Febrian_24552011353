@@ -37,8 +37,8 @@ npm start
 ### Hasil Uji (Postman)
 | Pengujian | Screenshot |
 |---|---|
-| GET all | ![get](screenshots/api-get.png) |
-| GET by id | ![getid](screenshots/api-getid.png) |
-| POST | ![post](screenshots/api-post.png) |
-| PUT | ![put](screenshots/api-put.png) |
-| DELETE | ![delete](screenshots/api-delete.png) |
+| GET all | ![get](screenshots/png/api-get.png) |
+| GET by id | ![getid](screenshots/png/api-getid.png) |
+| POST | ![post](screenshots/png/api-post.png) |
+| PUT | ![put](screenshots/png/api-put.png) |
+| DELETE | ![delete](screenshots/png/api-delete.png) |
