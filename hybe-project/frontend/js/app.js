@@ -10,10 +10,12 @@ document.addEventListener("DOMContentLoaded", () => {
 function renderArtists() {
   const wrap = document.getElementById("artist-list");
   if (!wrap) return;
-  wrap.innerHTML = artists.map((a, i) => `
+  wrap.innerHTML = artists.map(a => `
     <div class="col-md-4 col-sm-6">
       <div class="card h-100 p-4 text-center">
-        <div class="icon-circle ${i % 2 === 0 ? "bg-p1" : "bg-p2"}">🎤</div>
+        <div class="logo-box">
+          <img src="${a.logo}" alt="Logo ${a.name}" onerror="this.replaceWith('🎤')">
+        </div>
         <h5 class="mt-3">${a.name}</h5>
         <div><span class="label-pill">${a.label}</span></div>
         <p class="text-muted small mt-2">Debut ${a.debut}</p>
@@ -42,7 +44,9 @@ function renderDetail() {
   if (!a) { box.innerHTML = '<div class="alert alert-warning">Data tidak ditemukan.</div>'; return; }
   box.innerHTML = `
     <div class="card p-4">
-      <div class="icon-circle bg-p2 mb-3">🎤</div>
+      <div class="logo-box logo-box-lg">
+        <img src="${a.logo}" alt="Logo ${a.name}" onerror="this.replaceWith('🎤')">
+      </div>
       <h2 class="text-center">${a.name}</h2>
       <table class="table mt-3">
         <tr><th width="30%">Label</th><td>${a.label}</td></tr>
